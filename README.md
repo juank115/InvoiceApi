@@ -20,7 +20,7 @@ Edita el archivo `.env`:
 
 ```
 DATABASE_URL=DRIVER={ODBC Driver 17 for SQL Server};SERVER=localhost\SQLEXPRESS;DATABASE=InvoiceDB;Trusted_Connection=yes;
-API_KEY=mi-clave-super-secreta-2026
+API_KEY=password
 ```
 
 Ejecuta `SQL/setup.sql` en SQL Server Management Studio para crear la base de datos y los stored procedures.
