@@ -27,6 +27,9 @@ DATABASE_URL=DRIVER={ODBC Driver 17 for SQL Server};SERVER=localhost\SQLEXPRESS;
 API_KEY=your-secret-api-key-here
 ```
 
+`API_KEY` es obligatoria (mínimo 16 caracteres); la API no arranca sin ella. Genera una con
+`python -c "import secrets; print(secrets.token_urlsafe(32))"`.
+
 Ejecuta `SQL/setup.sql` en SQL Server Management Studio para crear la base de datos y los stored procedures.
 
 ## Ejecutar
